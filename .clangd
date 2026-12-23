@@ -1,0 +1,12 @@
+If:
+    PathMatch: esp/.*
+CompileFlags:
+    CompilationDatabase: esp/build
+    Remove: [-f*, -m*]
+---
+If:
+    PathMatch: browser_client/USB_listener/.*
+CompileFlags:
+    CompilationDatabase: None
+    Compiler: /usr/bin/clang++
+    Add: [-std=c++11]

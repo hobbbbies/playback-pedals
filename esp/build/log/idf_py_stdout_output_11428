@@ -1,0 +1,1 @@
+Command: cmake -G Ninja -B /Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp

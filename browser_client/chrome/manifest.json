@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Playback Pedals",
+  "version": "0.1.0",
+  "description": "Browser client for the Playback Pedals YouTube controller.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

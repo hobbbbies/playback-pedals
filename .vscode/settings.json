@@ -1,0 +1,10 @@
+{
+    "idf.currentSetup": "/Users/stefanvitanov/repos/esp-idf",
+    "idf.projectDir": "${workspaceFolder}/esp",
+    "idf.buildPath": "${workspaceFolder}/esp/build",
+    "clangd.path": "/Users/stefanvitanov/.espressif/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**"
+    ]
+}
