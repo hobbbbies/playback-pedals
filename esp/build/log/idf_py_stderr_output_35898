@@ -1,0 +1,7 @@
+Command: /Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/bin/python /Users/stefanvitanov/repos/esp-idf/tools/idf_monitor.py -p /dev/cu.usbserial-0001 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/playback-pedals.elf /Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/bootloader.elf -m '/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/Users/stefanvitanov/repos/esp-idf/tools/idf.py'
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/cu.usbserial-0001 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/Users/stefanvitanov/repos/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/Users/stefanvitanov/repos/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is f25cb8b4464df12d78b8553fa0ef6448ccb8a9500373a39d7f0d23908de3e9df[0m
+[0m

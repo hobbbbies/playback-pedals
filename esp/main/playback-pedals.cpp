@@ -51,7 +51,7 @@ void pollPedals()
             if (pedal.stable_state) {
                 std::printf("PEDAL CMD: %s\n", pedal.command);
             } else {
-                std::printf("DEBUG: PEDAL NOT IN STABLE STATE");
+                std::printf("DEBUG: PEDAL NOT IN STABLE STATE\n");
             }
         }
     }

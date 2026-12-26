@@ -22,4 +22,4 @@ set confirm off
 set confirm on
 
 # Load application symbols
-file /Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/bootloader.elf
+file /Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/bootloader.elf

@@ -1,2 +1,2 @@
-source /Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/gdbinit/symbols
-source /Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/gdbinit/connect
+source /Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/gdbinit/symbols
+source /Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/gdbinit/connect

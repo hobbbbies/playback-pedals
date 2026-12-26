@@ -5,6 +5,12 @@
     "clangd.path": "/Users/stefanvitanov/.espressif/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clangd",
     "clangd.arguments": [
       "--background-index",
-      "--query-driver=**"
-    ]
+      "--query-driver=**",
+      "--compile-commands-dir=/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build"
+    ],
+    "idf.openOcdConfigs": [
+      "interface/ftdi/esp_ftdi.cfg",
+      "target/esp32.cfg"
+    ],
+    "idf.customExtraVars": {}
 }

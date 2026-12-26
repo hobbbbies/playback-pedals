@@ -3,6 +3,14 @@
   "name": "Playback Pedals",
   "version": "0.1.0",
   "description": "Browser client for the Playback Pedals YouTube controller.",
+  "permissions": [
+    "nativeMessaging",
+    "tabs",
+    "webNavigation"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
   "content_scripts": [
     {
       "matches": ["https://www.youtube.com/*"],

@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "playback-pedals",
-    "project_version":    "1",
+    "project_version":    "f0debf3-dirty",
     "project_path":       "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp",
     "idf_path":           "/Users/stefanvitanov/repos/esp-idf",
     "build_dir":          "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build",
@@ -1551,11 +1551,11 @@
             "type": "LIBRARY",
             "lib": "__idf_main",
             "reqs": [],
-            "priv_reqs": [ "esp_driver_gpio" ],
+            "priv_reqs": [ "esp_driver_gpio", "freertos" ],
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/esp-idf/main/libmain.a",
-            "sources": [ "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/main/playback-pedals.cpp" ],
+            "sources": [ "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/main/playback-pedals.c" ],
             "include_dirs": [ "." ]
         },
         "mbedtls": {
@@ -3382,7 +3382,7 @@
             "dir": "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/main",
             "lib": "__idf_main",
             "reqs": [],
-            "priv_reqs": [ "esp_driver_gpio" ],
+            "priv_reqs": [ "esp_driver_gpio", "freertos" ],
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "include_dirs": [ "." ]

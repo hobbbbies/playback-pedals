@@ -1,129 +1,281 @@
 # ninja log v6
-5	86	1797103953078011132	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/util.c.obj	7f23a739cca6953f
-5	109	1797103953077615686	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_lock.c.obj	3de98c56fbe505
-5	117	1797103953078180419	esp-idf/log/CMakeFiles/__idf_log.dir/src/util.c.obj	276236b1268f6679
-7	118	1797103953079484462	esp-idf/log/CMakeFiles/__idf_log.dir/src/log.c.obj	d50f29fafda58497
-7	121	1797103953080124401	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	b82754fbca297f3e
-6	121	1797103953078954354	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_print.c.obj	ec56835e4dbbd553
-5	124	1797103953077411109	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_timestamp_common.c.obj	137dee5efcbb6f5b
-4	124	1797103953077080202	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_timestamp.c.obj	f3cd63204c4d8d06
-6	141	1797103953078772234	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_format_text.c.obj	dbac13779224886a
-5	183	1797103953077829304	esp-idf/log/CMakeFiles/__idf_log.dir/src/buffer/log_buffers.c.obj	cb4fb5b65400a51a
-124	183	1797103953196533794	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	d2fdc001d84a7e5f
-109	189	1797103953182003525	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj	c8b3946d5c84b3ff
-121	240	1797103953193611382	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	dae28ccfcdb84154
-118	268	1797103953190311357	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_serial_output.c.obj	40a8589b653fb52d
-183	273	1797103953255562340	esp-idf/log/liblog.a	264137a70afcc79d
-121	291	1797103953193926123	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj	6017fd5bf81f4612
-184	307	1797103953256344608	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_cpu_intr.c.obj	8dd6dc7e58fb8455
-240	355	1797103953313263884	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cpu_region_protect.c.obj	7ae92b30b32e6150
-124	358	1797103953197209148	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	d35a628c5843ff45
-189	360	1797103953261566825	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	735659ed79857f36
-291	423	1797103953363621818	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_init.c.obj	cb9f9c4a512e1e74
-360	499	1797103953432476192	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	407101a5245510
-359	507	1797103953431276312	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/chip_info.c.obj	c5434abb6be60ef5
-273	521	1797103953345549365	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk_init.c.obj	6cb2c7e09c275083
-423	534	1797103953496154306	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_table.c.obj	16c2ecfa7049cbd2
-141	559	1797103953213460740	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	f1d30798b9985e79
-499	645	1797103953572006759	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_fields.c.obj	a370cf50f1c611fe
-307	651	1797103953379794037	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_sleep.c.obj	18a19985fc3e074c
-534	666	1797103953606934743	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	f187c00cd7ac33b8
-87	687	1797103953159403085	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj	3d8653bbd445de4a
-507	754	1797103953579562489	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_utility.c.obj	efc72735a9954e67
-355	774	1797103953427749919	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_time.c.obj	f9f62999f6465489
-687	779	1797103953759570497	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	37e1a34cade26d4b
-521	789	1797103953593866389	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	85db7f27db24b527
-118	808	1797103953190704803	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	cc3e33915cbdfce5
-754	823	1797103953826376391	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	d63be05daf483f24
-645	829	1797103953717843344	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj	1a0e5d6e216f5e72
-560	832	1797103953632288976	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	b6be38309199968f
-652	839	1797103953724294565	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	19c6dcd122812db6
-774	885	1797103953846948310	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	fb2351724826a9ae
-808	895	1797103953880788536	esp-idf/esp_rom/libesp_rom.a	aadab5343ca1f3f6
-895	955	1797103953967356998	esp-idf/esp_common/libesp_common.a	231f25dc2b45ca65
-823	969	1797103953895652169	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	32395984212f6ddc
-779	981	1797103953852089738	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	f25da18ece4431d7
-666	999	1797103953738936497	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	8361fea619f3d1c0
-829	1071	1797103953901627863	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32.c.obj	a80f3b6c5df4fb06
-969	1088	1797103954041872909	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	a3c9a02faf98263f
-1000	1099	1797103954072333945	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_sha.c.obj	1fa451b5bb76b355
-268	1195	1797103953340999795	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk.c.obj	464ab48d15de9de7
-839	1198	1797103953912202918	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	90bd5027f814df52
-789	1199	1797103953861948356	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	5925ed89068eaf5b
-1088	1211	1797103954160695311	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj	2c36a8827cc8bd64
-1199	1247	1797103954271804780	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_soc.c.obj	85d23a1e28556431
-1198	1261	1797103954270369657	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj	962196c993176da0
-1195	1289	1797103954267500744	esp-idf/esp_hw_support/libesp_hw_support.a	e7475f17f1a62dae
-1261	1312	1797103954333291169	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_lock.c.obj	a9d7b844d872e7c2
-1099	1325	1797103954172122340	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj	97a7dbe8e797249
-1247	1349	1797103954320193107	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj	412dc0a7282b9f8
-1289	1356	1797103954361625228	esp-idf/esp_system/libesp_system.a	ad129617e550af96
-1325	1365	1797103954397649970	esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/esp32/mwdt_periph.c.obj	8f013d162befbd5d
-1312	1393	1797103954384321166	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_periph_clk.c.obj	de0a4606f8aed3d9
-886	1395	1797103953958303022	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32.c.obj	eb74635374ac3803
-1071	1439	1797103954143421209	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj	2a0d5184f1d6850e
-1357	1443	1797103954429285179	esp-idf/efuse/libefuse.a	72eb615b24a20ab7
-1393	1464	1797103954465541123	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/esp32/timer_periph.c.obj	979e6df7765dcc7b
-1365	1474	1797103954437929709	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/timer_hal.c.obj	30bc4d2109ac34af
-1395	1475	1797103954467489606	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	a2a041e0c4ddd9c5
-1475	1542	1797103954548195704	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/rtc_io_periph.c.obj	8dd09ebe3d937dfc
-1439	1554	1797103954511457775	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	bb43cc07dd42250d
-1464	1554	1797103954536584181	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/gpio_hal.c.obj	e9700606914dd4e0
-1211	1563	1797103954283986703	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_esp32.c.obj	ba80a7572f7a1418
-1474	1574	1797103954546799913	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/rtc_io_hal.c.obj	cdf0e925af435d95
-1542	1603	1797103954614345243	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/sdm_hal.c.obj	94044ce6e4890b73
-1554	1611	1797103954626385170	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/sdm_periph.c.obj	e27fd4ede2d6bb8c
-1349	1618	1797103954422129688	esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/wdt_hal_iram.c.obj	afea9414cb7665db
-1563	1639	1797103954635669556	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	5cbeb498e791df54
-832	1678	1797103953904932055	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	80be7ec3bab707b
-1574	1695	1797103954647087168	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	cec75877e259e7c2
-1554	1718	1797103954626755534	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	e8be303ffaf69b6
-1618	1719	1797103954690690473	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/cache_hal_esp32.c.obj	ac7c3245df27d477
-1678	1736	1797103954750536911	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/esp32/i2s_periph.c.obj	214a6bfdc802f450
-1603	1736	1797103954675875380	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/efuse_hal.c.obj	83289971c5338bdf
-1718	1761	1797103954790489410	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	51b95b42ad1469b2
-1719	1762	1797103954792068987	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/interrupts.c.obj	72a461fc17457a
-955	1763	1797103954027498427	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	5f765a13c91fb636
-1695	1769	1797103954767280113	esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj	1b08ac1e966741b7
-1737	1782	1797103954809275758	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/uart_periph.c.obj	f82b9be259d9bb79
-1736	1787	1797103954808360869	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/gpio_periph.c.obj	825e92cec7dbe785
-1761	1811	1797103954833730434	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dport_access.c.obj	399d9428df4f8f72
-1762	1813	1797103954834512702	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/adc_periph.c.obj	55e35fea44db2447
-1763	1821	1797103954835913243	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/spi_periph.c.obj	bf25ac59966915fc
-1769	1823	1797103954842164346	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/ledc_periph.c.obj	f3869b5781d4a546
-1782	1832	1797103954854370851	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mpi_periph.c.obj	56fb7c69f2110709
-1787	1840	1797103954859357158	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdmmc_periph.c.obj	f6d44766dc68af6b
-1813	1848	1797103954886219053	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dac_periph.c.obj	6636b313f2726ca8
-1811	1850	1797103954883439346	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/touch_sensor_periph.c.obj	96287c2db9c13e3c
-1850	1868	1797103954935496561	project_elf_src_esp32.c	33cf4953445f5629
-1850	1868	1797103954935496561	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/project_elf_src_esp32.c	33cf4953445f5629
-1823	1869	1797103954895950259	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/power_supply_periph.c.obj	986cdf1439cafb51
-1639	1870	1797103954711832333	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/i2s_hal.c.obj	5b260b5d503d5100
-1832	1877	1797103954946928591	ld/bootloader.ld	a35ec22f0be9404f
-1832	1877	1797103954946928591	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/ld/bootloader.ld	a35ec22f0be9404f
-1821	1883	1797103954893512749	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdio_slave_periph.c.obj	41308436635ee1ea
-981	1883	1797103954054033790	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	1c2bac2c2b36a457
-1841	1889	1797103954913257193	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj	1f5e64fbd8525fae
-1611	1905	1797103954683601896	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	caffdb62bdd70ca8
-1878	1912	1797103954950218782	CMakeFiles/bootloader.elf.dir/project_elf_src_esp32.c.obj	2162803f46a4f8cb
-1848	1914	1797103954921034333	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	6f65241b6b185c53
-1877	1930	1797103954949978623	esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj	31cf432d9378fd0d
-1883	1963	1797103954955962525	esp-idf/bootloader_support/libbootloader_support.a	93c0dbda3a6fc8ad
-1963	1998	1797103955035812274	esp-idf/esp_security/libesp_security.a	15d2eb598f99a717
-1998	2031	1797103955070321271	esp-idf/esp_hal_wdt/libesp_hal_wdt.a	1fd10d9aefe62884
-2031	2065	1797103955103644221	esp-idf/esp_hal_timg/libesp_hal_timg.a	f9f0b2f9814dcde7
-2065	2098	1797103955137779021	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	61382d941f3caa57
-1443	2103	1797103954515908057	esp-idf/micro-ecc/CMakeFiles/__idf_micro-ecc.dir/uECC_verify_antifault.c.obj	9e6b5e1b5fd108ed
-2098	2130	1797103955170395950	esp-idf/spi_flash/libspi_flash.a	a0c1625742aa2d72
-2130	2161	1797103955202519394	esp-idf/micro-ecc/libmicro-ecc.a	106fc787de2dcd98
-2161	2197	1797103955233846654	esp-idf/esp_hal_gpio/libesp_hal_gpio.a	cee0c3f2d605f73
-2198	2236	1797103955270226219	esp-idf/hal/libhal.a	9b1ec5cdec5ed64e
-2236	2268	1797103955308625681	esp-idf/esp_hal_i2s/libesp_hal_i2s.a	41a9d236b80614be
-2268	2317	1797103955340818707	esp-idf/soc/libsoc.a	a1887edb2d479e20
-2317	2348	1797103955389476275	esp-idf/xtensa/libxtensa.a	7b6f4537c1ed142e
-2348	2378	1797103955420810077	esp-idf/main/libmain.a	c49eef03050c5821
-2378	2442	1797103955450519844	bootloader.elf	f1f4da16a5de91c
-2442	2555	1797103955627228660	.bin_timestamp	33bc5b5bb297a6a6
-2442	2555	1797103955627228660	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/.bin_timestamp	33bc5b5bb297a6a6
-2555	2600	1797103955627988512	CMakeFiles/bootloader_check_size	93499f0ef830bd69
-2555	2600	1797103955627988512	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/CMakeFiles/bootloader_check_size	93499f0ef830bd69
+7	58	1798310836354755894	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/CMakeFiles/bootloader_check_size	92fe9581f78ef2f8
+6715	7111	1798240531040754919	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/.bin_timestamp	5ca06b27cd6e3bc4
+6332	6438	1798240530262949522	esp-idf/soc/libsoc.a	a1887edb2d479e20
+6222	6332	1798240530152885778	esp-idf/esp_hal_i2s/libesp_hal_i2s.a	41a9d236b80614be
+6086	6222	1798240530017041334	esp-idf/hal/libhal.a	9b1ec5cdec5ed64e
+5818	5929	1798240529748721797	esp-idf/micro-ecc/libmicro-ecc.a	106fc787de2dcd98
+5929	6086	1798240529860105557	esp-idf/esp_hal_gpio/libesp_hal_gpio.a	cee0c3f2d605f73
+5598	5693	1798240529528873761	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	61382d941f3caa57
+6491	6547	1798240530421540558	esp-idf/main/libmain.a	c49eef03050c5821
+5479	5597	1798240529409879652	esp-idf/esp_hal_timg/libesp_hal_timg.a	f9f0b2f9814dcde7
+5086	5363	1798240529018203675	esp-idf/esp_security/libesp_security.a	15d2eb598f99a717
+3478	5317	1798240527408983897	esp-idf/micro-ecc/CMakeFiles/__idf_micro-ecc.dir/uECC_verify_antifault.c.obj	4f8daa23feabc77a
+4751	5233	1798240528682305013	esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj	8cee6abab15f801
+4752	5164	1798240528682730213	CMakeFiles/bootloader.elf.dir/project_elf_src_esp32.c.obj	1bdf8a635fc8b6dd
+4690	5100	1798240528620782519	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj	afa846acf5d2949c
+4590	4751	1798240528679970476	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/ld/bootloader.ld	42b5704b4238e72a
+4699	4743	1798240528671835386	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/project_elf_src_esp32.c	f1cf6754599f2d42
+4699	4743	1798240528671835386	project_elf_src_esp32.c	f1cf6754599f2d42
+4589	4734	1798240528519593641	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/power_supply_periph.c.obj	1a41d2762dfb2731
+4570	4710	1798240528500737013	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dac_periph.c.obj	f1c531b2daa14870
+6547	6715	1798240530478000235	bootloader.elf	5f352a7df9b066fd
+4568	4695	1798240528499504205	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/touch_sensor_periph.c.obj	2aa01d240dd0035e
+7	58	1798310836354755894	CMakeFiles/bootloader_check_size	92fe9581f78ef2f8
+4227	4334	1798240528158365146	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/gpio_periph.c.obj	52c8682697934643
+4010	4568	1798240527941038228	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/cache_hal_esp32.c.obj	43f1aacd8e43d91f
+4284	4415	1798240528215543893	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/uart_periph.c.obj	ed4c9235101451f0
+4290	4414	1798240528220697916	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dport_access.c.obj	f8c78f93b7abb4d4
+38	866	1798240523969445538	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_print.c.obj	8ed5cb93df01c67b
+4310	4412	1798240528240830061	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/adc_periph.c.obj	62b36098aaa8134b
+4226	4310	1798240528157055047	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/interrupts.c.obj	1ad757bb6f8e6268
+1671	1884	1798240525601875483	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_table.c.obj	71d9395f011498f4
+2549	4227	1798240526480274728	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	cce45f599e725790
+1406	2193	1798240525337426203	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_time.c.obj	f1c0e67cf459e3e9
+3879	4226	1798240527810196436	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	ead7cf5f85270141
+3581	4022	1798240527511729618	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/rtc_io_hal.c.obj	900d051452bf5364
+3624	3943	1798240527555243426	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/sdm_hal.c.obj	2eb1d0e73d23a09a
+3255	3623	1798240527185856801	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/timer_hal.c.obj	3c468f9c1973455c
+1014	1473	1798240524944897742	esp-idf/log/liblog.a	264137a70afcc79d
+3465	3592	1798240527395888530	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	8993bd815dbfed29
+6438	6490	1798240530369153509	esp-idf/xtensa/libxtensa.a	7b6f4537c1ed142e
+3884	4012	1798240527814602015	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	dd0f45de3846a6e6
+4012	4590	1798240527942749361	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/i2s_hal.c.obj	9e23ad1ad8cc8553
+3464	3581	1798240527394857801	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	561d756e122b94f6
+4413	4690	1798240528343596615	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/ledc_periph.c.obj	14781b758adf26ba
+3265	3478	1798240527196302345	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/esp32/timer_periph.c.obj	d1005318e8bdc375
+13	882	1798240523944151079	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_timestamp.c.obj	7aff28bf28e2f614
+2473	3942	1798240526404468808	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	3131c3faeb3086ea
+3071	3232	1798240527002291299	esp-idf/esp_system/libesp_system.a	ad129617e550af96
+5693	5818	1798240529624047841	esp-idf/spi_flash/libspi_flash.a	a0c1625742aa2d72
+3075	3204	1798240527006138681	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_lock.c.obj	46141ee2f3a3e7a2
+4022	4186	1798240527952936535	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/esp32/i2s_periph.c.obj	c5a14261b41f57e7
+2553	4613	1798240526484239691	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	aa8da85b562d3066
+2948	3075	1798240526879026524	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_soc.c.obj	a98df9d6b35fa2b4
+889	1306	1798240524819942417	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	e73a90bde3c93e7
+4186	4290	1798240528116700802	esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj	cdc24907fc3498ac
+2900	3068	1798240526831134927	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj	14ff984f945919e6
+2844	2985	1798240526775252322	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj	2df3bc7a687fbbc6
+4414	4699	1798240528345196500	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mpi_periph.c.obj	b9e808405621e400
+18	1014	1798240523949426433	esp-idf/log/CMakeFiles/__idf_log.dir/src/buffer/log_buffers.c.obj	6c38cf987540a2e3
+2748	3486	1798240526679543961	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj	6f41e39d3329c92f
+2551	2874	1798240526482344187	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	63f75a5c6c724917
+3205	3884	1798240527135621376	esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/wdt_hal_iram.c.obj	a61a17fa1d06fc46
+2525	2900	1798240526456535238	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	a14e5dc9ca4114a3
+1936	2844	1798240525866914460	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	8f7127b74af1d430
+16	860	1798240523946912941	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_lock.c.obj	bf3295d7cb923b1c
+2579	2947	1798240526510303343	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_sha.c.obj	489e57c024ac139
+2366	2748	1798240526296688727	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	dd30cb04c370c77
+2266	2407	1798240526196978861	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	77f76dad631143
+1960	2579	1798240525891496599	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	213155be017683ee
+2538	3187	1798240526469300820	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32.c.obj	2502e3013dcb2d82
+4590	4751	1798240528679970476	ld/bootloader.ld	42b5704b4238e72a
+2193	2549	1798240526124078259	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	132a9774e6ca6f21
+34	889	1798240523965566240	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_format_text.c.obj	5f231b8615403370
+4581	4894	1798240528512108706	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdio_slave_periph.c.obj	c1d2337d6e97119c
+3862	4010	1798240527792709822	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/sdm_periph.c.obj	e95d1a6765df2e1d
+2389	2538	1798240526319678565	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	9d2bc5d16726e1cb
+3486	3858	1798240527417198818	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/gpio_hal.c.obj	3d95d10f678f6c0f
+2263	2388	1798240526194241707	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	68465d283e7f4ed2
+861	1267	1798240524791954011	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_serial_output.c.obj	4dc28c27de686c4c
+1786	2361	1798240525717438202	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_utility.c.obj	9eee10d7cfde9b0b
+2875	3110	1798240526805641347	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj	b8cb84698023f1a5
+1909	2266	1798240525840004074	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	98eb9e7909ae18e8
+1267	2831	1798240525197950872	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk.c.obj	b56a31fc978115aa
+2407	2553	1798240526338291822	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32.c.obj	c41d80fc5ab7e2dc
+43	861	1798240523973970199	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	cdc8151271d77e45
+3111	3464	1798240527041655647	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_periph_clk.c.obj	eb5b3debca82d11
+1397	2263	1798240525327862516	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_sleep.c.obj	fbbc8d4055459cca
+1684	2053	1798240525615522505	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_fields.c.obj	477d17647d1cf269
+6715	7111	1798240531040754919	.bin_timestamp	5ca06b27cd6e3bc4
+1214	1684	1798240525145014167	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	13d4962e54515bbc
+1640	1957	1798240525570861595	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	cdf3eba0dd26fadf
+883	1209	1798240524813835829	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj	73a375dd979a5699
+1308	1909	1798240525238886648	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_init.c.obj	cc7dd7945dac19b3
+1884	2473	1798240525815438601	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	468081006dba4fda
+1512	1783	1798240525443405736	esp-idf/esp_rom/libesp_rom.a	aadab5343ca1f3f6
+23	853	1798240523954513666	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/util.c.obj	cc77193f9f69af44
+3899	4188	1798240527830144458	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	f1ff58a6cc840ae1
+3232	3465	1798240527162823589	esp-idf/efuse/libefuse.a	72eb615b24a20ab7
+1215	1670	1798240525145710945	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cpu_region_protect.c.obj	6641826fe94b48f9
+1209	1639	1798240525139920018	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_cpu_intr.c.obj	d82c2d0b4dd767a5
+4334	4570	1798240528265518531	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/spi_periph.c.obj	52dfd1cd413525e7
+863	1512	1798240524793819308	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	891022ad07b5cdb3
+2053	2365	1798240525984375016	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	29abc52bf5c46e97
+4613	5085	1798240528543990951	esp-idf/bootloader_support/libbootloader_support.a	93c0dbda3a6fc8ad
+3942	4586	1798240527873331939	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/efuse_hal.c.obj	adb3626b14edd2e7
+1012	1406	1798240524943403772	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	cc9689da7f11aa67
+4188	4284	1798240528119448456	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	d6d26e1f44477e37
+5363	5479	1798240529293712111	esp-idf/esp_hal_wdt/libesp_hal_wdt.a	1fd10d9aefe62884
+866	1308	1798240524796733292	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	8000c12ef3a0f2f5
+1950	2551	1798240525881383257	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj	bf45ee2f69fd1fa0
+3187	3255	1798240527118519172	esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/esp32/mwdt_periph.c.obj	612aacdbda6390a8
+853	1397	1798240524784569574	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj	a34f475ce7e19069
+4415	4709	1798240528346364102	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdmmc_periph.c.obj	e440a70f726980f4
+2361	2525	1798240526292349687	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	d7fc90d9687a2e21
+4696	5103	1798240528626620570	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	15c7a0ac9063274d
+3943	4581	1798240527874433709	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	e5ada9d7c5ec3305
+1783	1936	1798240525714591466	esp-idf/esp_common/libesp_common.a	231f25dc2b45ca65
+14	1012	1798240523945420137	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_timestamp_common.c.obj	38093cb84f83ef5d
+2836	3071	1798240526767498767	esp-idf/esp_hw_support/libesp_hw_support.a	e7475f17f1a62dae
+884	1214	1798240524815591961	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	abd46d8b775f2b7c
+39	884	1798240523969961195	esp-idf/log/CMakeFiles/__idf_log.dir/src/log.c.obj	4dde9b13fdd4cffb
+1474	1786	1798240525405475693	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/chip_info.c.obj	2472f85839508e6
+3068	3265	1798240526999441897	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj	35d8e70d416798c9
+3592	3899	1798240527522728610	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/rtc_io_periph.c.obj	7bc7caddee4f1d0d
+26	863	1798240523957596230	esp-idf/log/CMakeFiles/__idf_log.dir/src/util.c.obj	31b15e987b83e2a6
+860	1215	1798240524791084945	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj	488b676a078225a7
+2985	3879	1798240526916273789	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_esp32.c.obj	1dab748882af97bb
+1306	1950	1798240525237590548	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk_init.c.obj	1836d61244ecd740
+6	5069	1798311618765501888	build.ninja	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/xtensa/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_libc/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/soc/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_i2s/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/hal/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_dma/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_gpio/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_usb/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/micro-ecc/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_mspi/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/spi_flash/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_bootloader_format/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_app_format/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/partition_table/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esptool_py/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_timg/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_wdt/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_security/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/bootloader_support/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/efuse/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_system/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hw_support/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hw_support/port/esp32/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hw_support/lowpower/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_common/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_rom/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/log/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/bootloader/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_stdio/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/freertos/cmake_install.cmake	4a46850b389e6dfd
+6	5069	1798311618765501888	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/main/cmake_install.cmake	4a46850b389e6dfd
+4	79	1798311618778149856	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_lock.c.obj	bf3295d7cb923b1c
+5	80	1798311618778538262	esp-idf/log/CMakeFiles/__idf_log.dir/src/util.c.obj	31b15e987b83e2a6
+6	82	1798311618780211047	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	cdc8151271d77e45
+4	84	1798311618777757118	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_timestamp.c.obj	7aff28bf28e2f614
+4	86	1798311618777995694	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_timestamp_common.c.obj	38093cb84f83ef5d
+5	87	1798311618779137578	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_print.c.obj	8ed5cb93df01c67b
+5	95	1798311618778749339	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_format_text.c.obj	5f231b8615403370
+6	100	1798311618779691187	esp-idf/log/CMakeFiles/__idf_log.dir/src/log.c.obj	4dde9b13fdd4cffb
+86	124	1798311618859787047	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	abd46d8b775f2b7c
+82	146	1798311618855504754	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	8000c12ef3a0f2f5
+84	157	1798311618857454406	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj	73a375dd979a5699
+124	177	1798311618898217899	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	13d4962e54515bbc
+100	180	1798311618874222965	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_cpu_intr.c.obj	d82c2d0b4dd767a5
+79	186	1798311618852931870	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_serial_output.c.obj	4dc28c27de686c4c
+5	190	1798311618778305394	esp-idf/log/CMakeFiles/__idf_log.dir/src/buffer/log_buffers.c.obj	6c38cf987540a2e3
+87	191	1798311618860772602	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	e73a90bde3c93e7
+146	231	1798311618919694989	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cpu_region_protect.c.obj	6641826fe94b48f9
+95	252	1798311618868463922	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	cc9689da7f11aa67
+190	269	1798311618963694680	esp-idf/log/liblog.a	264137a70afcc79d
+231	291	1798311619005168861	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/chip_info.c.obj	2472f85839508e6
+180	293	1798311618953819089	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_init.c.obj	cc7dd7945dac19b3
+7	310	1798311618780676784	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj	a34f475ce7e19069
+252	315	1798311619025924513	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	cdf3eba0dd26fadf
+269	328	1798311619042499036	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_table.c.obj	71d9395f011498f4
+177	332	1798311618951133542	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk_init.c.obj	1836d61244ecd740
+291	372	1798311619064939556	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_fields.c.obj	477d17647d1cf269
+188	377	1798311618961434620	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_sleep.c.obj	fbbc8d4055459cca
+315	384	1798311619088471545	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	98eb9e7909ae18e8
+191	410	1798311618965066391	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_time.c.obj	f1c0e67cf459e3e9
+293	412	1798311619066734588	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_utility.c.obj	9eee10d7cfde9b0b
+310	429	1798311619083523896	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	468081006dba4fda
+332	442	1798311619105529304	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj	bf45ee2f69fd1fa0
+384	458	1798311619158019376	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	132a9774e6ca6f21
+80	472	1798311618854087628	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	891022ad07b5cdb3
+410	476	1798311619184047459	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	68465d283e7f4ed2
+412	476	1798311619185782409	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	77f76dad631143
+430	499	1798311619203309071	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	d7fc90d9687a2e21
+372	506	1798311619145619608	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	213155be017683ee
+458	524	1798311619231532550	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	9d2bc5d16726e1cb
+377	536	1798311619150915289	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	29abc52bf5c46e97
+472	543	1798311619245706684	esp-idf/esp_rom/libesp_rom.a	aadab5343ca1f3f6
+476	544	1798311619249861523	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32.c.obj	c41d80fc5ab7e2dc
+442	569	1798311619216150035	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	dd30cb04c370c77
+328	602	1798311619101446963	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	8f7127b74af1d430
+499	606	1798311619272694115	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	a14e5dc9ca4114a3
+543	625	1798311619316676765	esp-idf/esp_common/libesp_common.a	231f25dc2b45ca65
+536	626	1798311619309795422	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	63f75a5c6c724917
+157	631	1798311618931164033	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk.c.obj	b56a31fc978115aa
+506	657	1798311619280102527	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32.c.obj	2502e3013dcb2d82
+569	673	1798311619342863303	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_sha.c.obj	489e57c024ac139
+626	689	1798311619400042948	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj	14ff984f945919e6
+476	697	1798311619250226554	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	3131c3faeb3086ea
+606	698	1798311619380297183	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj	2df3bc7a687fbbc6
+631	722	1798311619404815602	esp-idf/esp_hw_support/libesp_hw_support.a	e7475f17f1a62dae
+602	725	1798311619376173177	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj	6f41e39d3329c92f
+625	736	1798311619399080225	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj	b8cb84698023f1a5
+689	749	1798311619462937053	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_lock.c.obj	46141ee2f3a3e7a2
+673	764	1798311619447061677	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj	35d8e70d416798c9
+697	776	1798311619470929948	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_periph_clk.c.obj	eb5b3debca82d11
+722	778	1798311619495589863	esp-idf/esp_system/libesp_system.a	ad129617e550af96
+725	784	1798311619498522862	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/timer_hal.c.obj	3c468f9c1973455c
+736	787	1798311619509910992	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/esp32/timer_periph.c.obj	d1005318e8bdc375
+749	802	1798311619522525296	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	561d756e122b94f6
+698	813	1798311619471512014	esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/wdt_hal_iram.c.obj	a61a17fa1d06fc46
+764	823	1798311619538248884	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	8993bd815dbfed29
+787	840	1798311619560878983	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/rtc_io_periph.c.obj	7bc7caddee4f1d0d
+778	845	1798311619551615333	esp-idf/efuse/libefuse.a	72eb615b24a20ab7
+802	853	1798311619575351316	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/sdm_hal.c.obj	2eb1d0e73d23a09a
+813	858	1798311619586997897	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/esp32/sdm_periph.c.obj	e95d1a6765df2e1d
+784	880	1798311619557974525	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/rtc_io_hal.c.obj	900d051452bf5364
+524	882	1798311619297911472	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	cce45f599e725790
+776	887	1798311619550150083	esp-idf/esp_hal_gpio/CMakeFiles/__idf_esp_hal_gpio.dir/gpio_hal.c.obj	3d95d10f678f6c0f
+840	900	1798311619613794876	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	dd0f45de3846a6e6
+845	907	1798311619618461452	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	f1ff58a6cc840ae1
+657	928	1798311619430535820	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_esp32.c.obj	1dab748882af97bb
+887	941	1798311619660819593	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/esp32/i2s_periph.c.obj	c5a14261b41f57e7
+900	947	1798311619673994943	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	d6d26e1f44477e37
+907	953	1798311619681262704	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/gpio_periph.c.obj	52c8682697934643
+853	956	1798311619626860932	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/efuse_hal.c.obj	adb3626b14edd2e7
+823	959	1798311619596577621	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	ead7cf5f85270141
+880	962	1798311619654082318	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/cache_hal_esp32.c.obj	43f1aacd8e43d91f
+929	976	1798311619702327506	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/uart_periph.c.obj	ed4c9235101451f0
+941	991	1798311619715213864	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dport_access.c.obj	f8c78f93b7abb4d4
+947	993	1798311619720785338	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/adc_periph.c.obj	62b36098aaa8134b
+953	1000	1798311619726801633	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/spi_periph.c.obj	52dfd1cd413525e7
+959	1001	1798311619732623808	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mpi_periph.c.obj	b9e808405621e400
+956	1002	1798311619730037336	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/ledc_periph.c.obj	14781b758adf26ba
+962	1017	1798311619736036548	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdmmc_periph.c.obj	e440a70f726980f4
+976	1024	1798311619749983211	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dac_periph.c.obj	f1c531b2daa14870
+993	1031	1798311619803177723	ld/bootloader.ld	42b5704b4238e72a
+993	1031	1798311619803177723	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/ld/bootloader.ld	42b5704b4238e72a
+991	1047	1798311619765078592	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdio_slave_periph.c.obj	c1d2337d6e97119c
+858	1050	1798311619632139164	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	e5ada9d7c5ec3305
+545	1051	1798311619318311051	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	aa8da85b562d3066
+1000	1053	1798311619773627652	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	15c7a0ac9063274d
+882	1059	1798311619656146886	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/i2s_hal.c.obj	9e23ad1ad8cc8553
+1031	1080	1798311619804547478	esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj	8cee6abab15f801
+1051	1116	1798311619824487311	esp-idf/bootloader_support/libbootloader_support.a	93c0dbda3a6fc8ad
+1116	1149	1798311619889716038	esp-idf/esp_security/libesp_security.a	15d2eb598f99a717
+1149	1181	1798311619922455148	esp-idf/esp_hal_wdt/libesp_hal_wdt.a	1fd10d9aefe62884
+1181	1213	1798311619954729021	esp-idf/esp_hal_timg/libesp_hal_timg.a	f9f0b2f9814dcde7
+1213	1244	1798311619986948478	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	61382d941f3caa57
+1244	1274	1798311620017619270	esp-idf/spi_flash/libspi_flash.a	a0c1625742aa2d72
+1274	1310	1798311620047865739	esp-idf/esp_hal_gpio/libesp_hal_gpio.a	cee0c3f2d605f73
+1310	1346	1798311620083482480	esp-idf/hal/libhal.a	9b1ec5cdec5ed64e
+1346	1377	1798311620120018695	esp-idf/esp_hal_i2s/libesp_hal_i2s.a	41a9d236b80614be
+1377	1425	1798311620151012477	esp-idf/soc/libsoc.a	a1887edb2d479e20
+1425	1456	1798311620198599434	esp-idf/xtensa/libxtensa.a	7b6f4537c1ed142e
+1456	1484	1798311620229439596	esp-idf/main/libmain.a	c49eef03050c5821
+1484	1543	1798311620258196647	bootloader.elf	5f352a7df9b066fd
+1543	1648	1798311620421019180	.bin_timestamp	1b4204fb182701dd
+1543	1648	1798311620421019180	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/.bin_timestamp	1b4204fb182701dd
+1648	1692	1798311620421783159	CMakeFiles/bootloader_check_size	92fe9581f78ef2f8
+1648	1692	1798311620421783159	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/CMakeFiles/bootloader_check_size	92fe9581f78ef2f8
+7	62	1798311944915429314	CMakeFiles/bootloader_check_size	92fe9581f78ef2f8
+7	62	1798311944915429314	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/CMakeFiles/bootloader_check_size	92fe9581f78ef2f8
+7	57	1798312088676882525	CMakeFiles/bootloader_check_size	92fe9581f78ef2f8
+7	57	1798312088676882525	/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/CMakeFiles/bootloader_check_size	92fe9581f78ef2f8

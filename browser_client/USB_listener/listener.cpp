@@ -1,5 +1,7 @@
 #include <cerrno>
 #include <cstddef>
+#include <cstdint>
+#include <cstdio>
 #include <cstring>
 #include <fcntl.h>
 #include <iostream>
@@ -15,7 +17,6 @@
 namespace {
 
 using std::cerr;
-using std::cout;
 using std::endl;
 
 constexpr char CMD_PREFIX[] = "PEDAL CMD:";
@@ -72,27 +73,32 @@ void pressKey(CGKeyCode key)
 }
 #endif
 
-void sendToChromeClient(PedalCommand cmd) {
-    switch (cmd) {
-        case PedalCommand::ToggleLoop:
-            const std::string json =
-                R"({"protocol":"playback-pedals","version":1,"command":")"
-                + "TOGGLE_LOOP"
-                + R"("})";
+void sendToChromeClient(PedalCommand cmd)
+{
+    if (cmd != PedalCommand::ToggleLoop) {
+        return;
+    }
 
-            std::uint32_t length =
-                static_cast<std::uint32_t>(json.size());
+    constexpr char json[] =
+        R"({"protocol":"playback-pedals","version":1,"command":"TOGGLE_LOOP"})";
+    constexpr std::uint32_t length = sizeof(json) - 1;
+    const unsigned char header[] = {
+        static_cast<unsigned char>(length & 0xff),
+        static_cast<unsigned char>((length >> 8) & 0xff),
+        static_cast<unsigned char>((length >> 16) & 0xff),
+        static_cast<unsigned char>((length >> 24) & 0xff),
+    };
 
-            std::fwrite(&length, sizeof(length), 1, stdout);
-            std::fwrite(json.data(), 1, json.size(), stdout);
-            std::fflush(stdout);
-            break;
+    if (std::fwrite(header, sizeof(header), 1, stdout) != 1
+        || std::fwrite(json, 1, length, stdout) != length
+        || std::fflush(stdout) != 0) {
+        cerr << "Error writing native messaging response" << endl;
     }
 }
 
 void processLine(const std::string& line)
 {
-    cout << "Read from serial port: " << line << endl;
+    cerr << "Read from serial port: " << line << endl;
     if (line.compare(0, sizeof(CMD_PREFIX) - 1, CMD_PREFIX) != 0) {
         return;
     }
@@ -107,26 +113,26 @@ void processLine(const std::string& line)
 
     const auto command = line.substr(openBracket + 1, closeBracket - openBracket - 1);
     if (command == "HANDLE_PLAYBACK") {
-        cout << "Play/pause" << endl;
+        cerr << "Play/pause" << endl;
 #ifdef __APPLE__
         pressKey(kVK_ANSI_K);
 #endif
         sendToChromeClient(PedalCommand::PlayPause);
     } else if (command == "FF") {
-        cout << "Fast forward" << endl;
+        cerr << "Fast forward" << endl;
 #ifdef __APPLE__
         pressKey(kVK_ANSI_L);
 #endif
         sendToChromeClient(PedalCommand::SeekForward);
     } else if (command == "REWIND") {
-        cout << "Rewind" << endl;
+        cerr << "Rewind" << endl;
 #ifdef __APPLE__
         pressKey(kVK_ANSI_J);
 #endif
         sendToChromeClient(PedalCommand::SeekBackward);
     } else if (command == "LOOP") {
         sendToChromeClient(PedalCommand::ToggleLoop);
-        cout << "Toggle loop" << endl;
+        cerr << "Toggle loop" << endl;
     } else {
         cerr << "Unknown pedal command" << endl;
     }
@@ -185,11 +191,6 @@ int main(int argc, char* argv[])
     if (!configureSerialPort(fd)) {
         close(fd);
         return 1;
-    }
-
-    constexpr char message[] = "Hello, Serial Port!";
-    if (write(fd, message, sizeof(message) - 1) == -1) {
-        cerr << "Error writing to serial port: " << std::strerror(errno) << endl;
     }
 
     const int status = readLoop(fd);

@@ -1,0 +1,157 @@
+Command: ninja flash
+[1mConfiguration Report                                                                                                                                                                 [0m
+ ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                                                                                                                                 
+   Verbosity: default                                                                                                                                                                
+   Defaults policy: sdkconfig                                                                                                                                                        
+  [38;5;154m [0m[38;5;154mStatus: Finished with notifications[0m[38;5;154m [0m                                                                                                                                              
+                                                                                                                                                                                     
+  [1;34mMiscellaneous                                                                                                                                                                    [0m  
+   ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────   
+    * Trying to set symbol ESPTOOLPY_FLASHSIZE_2MB to n, but it is currently selected by choice ESPTOOLPY_FLASHSIZE. For setting it to n, set another choice symbol to y instead.    
+   ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────   
+ ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+[33mCMake Warning at /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/stefanvitanov/repos/esp-idf/components/esp_wifi/wifi_apps/roaming_app/include'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/stefanvitanov/repos/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+[0m
+[33mCMake Warning at /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/stefanvitanov/repos/esp-idf/components/esp_wifi/wifi_apps/roaming_app/src'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/stefanvitanov/repos/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+[0m
+[33mCMake Warning at /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/stefanvitanov/repos/esp-idf/components/wpa_supplicant/src' belongs
+  to component wpa_supplicant but is being used by component esp_wifi.  It is
+  recommended to define the component dependency for esp_wifi on the
+  component wpa_supplicant, i.e.  'idf_component_register(...  PRIV_REQUIRES
+  wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and specify the
+  included directory as idf_component_register(...  PRIV_INCLUDE_DIRS <dir
+  relative to component>) in the CMakeLists.txt of component wpa_supplicant.
+Call Stack (most recent call first):
+  /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/stefanvitanov/repos/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+[0m
+[33mCMake Warning at /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/stefanvitanov/repos/esp-idf/components/wpa_supplicant/esp_supplicant/src'
+  belongs to component wpa_supplicant but is being used by component
+  esp_wifi.  It is recommended to define the component dependency for
+  esp_wifi on the component wpa_supplicant, i.e.  'idf_component_register(...
+  PRIV_REQUIRES wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component wpa_supplicant.
+Call Stack (most recent call first):
+  /Users/stefanvitanov/repos/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/stefanvitanov/repos/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+[0m
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/__main__.py", line 9, in <module>
+    esptool._main()
+    ~~~~~~~~~~~~~^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/__init__.py", line 1217, in _main
+    main()
+    ~~~~^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/__init__.py", line 1032, in main
+    cli(args=args, esp=esp)
+    ~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/cli_util.py", line 229, in __call__
+    return super().__call__(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/rich_click/rich_command.py", line 404, in __call__
+    return super().__call__(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/rich_click/rich_command.py", line 187, in main
+    rv = self.invoke(ctx)
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/click/core.py", line 1697, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/click/decorators.py", line 33, in new_func
+    return f(get_current_context(), *args, **kwargs)
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/__init__.py", line 688, in write_flash_cli
+    attach_flash(ctx.obj["esp"], kwargs.pop("spi_connection", None))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/cmds.py", line 1105, in attach_flash
+    flash_xmc_startup()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/cmds.py", line 1080, in flash_xmc_startup
+    if fast_check and is_xmc_chip_strict():
+                      ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/cmds.py", line 1058, in is_xmc_chip_strict
+    vendor_id, device_id, _ = _get_flash_info(esp, False)
+                              ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/cmds.py", line 342, in _get_flash_info
+    flash_id = esp.flash_id(cache=cache)
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/loader.py", line 1091, in flash_id
+    self.cache["flash_id"] = self.run_spiflash_command(SPIFLASH_RDID, b"", 24)
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/loader.py", line 1654, in run_spiflash_command
+    old_spi_usr2 = self.read_reg(SPI_USR2_REG)
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/loader.py", line 901, in read_reg
+    return self.check_command(
+           ~~~~~~~~~~~~~~~~~~^
+        "read target memory", self.ESP_CMDS["READ_REG"], command, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/loader.py", line 565, in check_command
+    val, data = self.command(op, data, chk, timeout=timeout)
+                ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/esptool/loader.py", line 539, in command
+    self._port.timeout = saved_timeout
+    ^^^^^^^^^^^^^^^^^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/serial/serialutil.py", line 372, in timeout
+    self._reconfigure_port()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages/serial/serialposix.py", line 517, in _reconfigure_port
+    termios.tcsetattr(
+    ~~~~~~~~~~~~~~~~~^
+        self.fd,
+        ^^^^^^^^
+        termios.TCSANOW,
+        ^^^^^^^^^^^^^^^^
+        [iflag, oflag, cflag, lflag, ispeed, ospeed, cc])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+termios.error: (22, 'Invalid argument')
+[31mCMake Error at /Users/stefanvitanov/repos/esp-idf/components/esptool_py/run_serial_tool.cmake:67 (message):
+  
+  /Users/stefanvitanov/.espressif/python_env/idf6.1_py3.14_env/bin/python;-m;esptool;--chip;esp32
+  failed.
+
+
+[0m

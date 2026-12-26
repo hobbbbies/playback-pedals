@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/build/bootloader/esp-idf/esp_hal_gpio/install_local_manifest.txt"
+  file(WRITE "/Users/stefanvitanov/repos/Personal Projects/playback-pedals/esp/build/bootloader/esp-idf/esp_hal_gpio/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
